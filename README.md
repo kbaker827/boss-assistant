@@ -1,5 +1,7 @@
 # Email Assistant for macOS 📧
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **AI assistant that manages your entire work inbox on macOS.**
 
 ## What It Does
